@@ -1,0 +1,161 @@
+/* === Estilos Generales === */
+body {
+  background: #f3e5f5; /* Lila claro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #111; /* Negro suave */
+}
+
+/* Botón volver */
+.btn-outline-secondary {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid #6a1b9a; /* Lila fuerte */
+  color: #6a1b9a;
+}
+.btn-outline-secondary:hover {
+  background-color: #6a1b9a; /* Lila fuerte */
+  color: #fff;
+}
+
+/* === Card principal === */
+.card {
+  border-radius: 15px;
+  border: 1px solid #d1c4e9; /* Lila suave */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  padding: 20px;
+}
+
+/* === Carrusel === */
+.carousel-inner {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+.carousel-item img {
+  object-fit: cover;
+  height: 400px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Flechas del carrusel */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(30%) sepia(80%) saturate(500%) hue-rotate(260deg) brightness(90%) contrast(90%);
+  width: 40px;
+  height: 40px;
+}
+
+/* === Info del producto === */
+#nombre-producto {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4a148c; /* Lila oscuro */
+  margin-bottom: 10px;
+}
+
+.descripcion {
+  font-size: 1.1rem;
+  color: #444; /* Gris oscuro (casi negro) */
+  margin-bottom: 15px;
+}
+
+.precio {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #8e24aa; /* Lila medio */
+}
+
+/* Botón carrito */
+.btn-carrito {
+  background: #6a1b9a; /* Lila fuerte */
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.btn-carrito:hover {
+  background: #4a148c; /* Lila oscuro */
+}
+
+/* === Cuadro detalles extra === */
+.detalles-extra {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 30px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.detalles-extra h4 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #6a1b9a; /* Lila fuerte */
+}
+
+.detalles-extra p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #333; /* Negro */
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 250px;
+  }
+  #nombre-producto {
+    font-size: 1.5rem;
+  }
+  .precio {
+    font-size: 1.2rem;
+  }
+}
+
+/* Fondo general */
+body {
+  background: linear-gradient(135deg, #e9d5ff, #d8b4fe); /* degradado lila claro */
+  font-family: Arial, sans-serif;
+}
+
+/* Tarjeta de login */
+.login-card {
+  width: 350px;
+  background: #fdfcff; /* casi blanco con toque lila */
+  border-radius: 15px;
+  border: 2px solid #d8b4fe;
+  box-shadow: 0 4px 12px rgba(180, 100, 255, 0.15);
+}
+
+/* Título */
+.login-card h3 {
+  color: #7e22ce; /* lila más suave */
+}
+
+/* Inputs */
+.login-card input {
+  border: 1px solid #d8b4fe;
+  background-color: #faf5ff; /* fondo lila muy claro */
+}
+
+.login-card input:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 6px #d8b4fe;
+}
+
+/* Botón */
+.btn-primary {
+  background-color: #c084fc; /* lila claro */
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #a855f7; /* un poco más fuerte al pasar */
+}
+

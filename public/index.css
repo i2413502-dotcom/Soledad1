@@ -1,0 +1,82 @@
+/* General */
+body {
+  background-color: #f3e5f5; /* Lila claro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #111; /* Negro suave */
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  color: #4a148c; /* Lila oscuro */
+  font-weight: bold;
+}
+
+/* Secciones */
+h3 {
+  color: #6a1b9a; /* Lila fuerte */
+  margin-top: 30px;
+}
+
+/* Formularios */
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input.form-control, textarea.form-control {
+  border-radius: 8px;
+  border: 1px solid #8e24aa; /* Lila medio */
+  padding: 10px;
+  font-size: 1rem;
+}
+
+/* Botones */
+.btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 5px;
+  transition: 0.3s ease;
+  color: white;
+}
+
+/* Botón Éxito (verde → lila suave) */
+.btn-success {
+  background-color: #ab47bc; /* Lila medio */
+  border-color: #ab47bc;
+}
+
+.btn-success:hover {
+  background-color: #8e24aa; /* Lila más fuerte */
+}
+
+/* Botón Primario (azul → lila oscuro) */
+.btn-primary {
+  background-color: #6a1b9a; /* Lila fuerte */
+  border-color: #6a1b9a;
+}
+
+.btn-primary:hover {
+  background-color: #4a148c; /* Lila oscuro */
+}
+
+/* Botón Advertencia (amarillo → negro) */
+.btn-warning {
+  background-color: #111; /* Negro */
+  border-color: #111;
+}
+
+.btn-warning:hover {
+  background-color: #333; /* Negro más suave */
+}
+
+/* Separación entre secciones */
+.mb-4 {
+  margin-bottom: 2rem !important;
+}
